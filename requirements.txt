@@ -41,3 +41,4 @@ rich>=13.9.0
 # ==========================================
 langsmith>=0.3.0
 langchain-google-genai
+tavily-python
