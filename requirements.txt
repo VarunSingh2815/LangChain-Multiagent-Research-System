@@ -40,3 +40,4 @@ rich>=13.9.0
 # Optional: LangChain Monitoring
 # ==========================================
 langsmith>=0.3.0
+langchain-google-genai
